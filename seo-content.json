@@ -1,0 +1,69 @@
+{
+  "origin": "https://cafenearme.pages.dev",
+  "siteName": "Cafes Near Me",
+  "slug": "cafe-wifi-work-and-menu-checklist",
+  "categoryLabel": "cafe",
+  "kicker": "Cafe discovery and work-friendly spaces",
+  "title": "Choosing a Cafe Near You: Coffee, Food, Wi-Fi, Seating and Work-Friendly Checks",
+  "description": "Compare nearby cafes by menu, seating, noise, power outlets, Wi-Fi policies, hours and facilities before meeting or working there.",
+  "intro": "A cafe listing may show a menu category or location, but it rarely confirms how suitable the space is for a meeting or a long work session. Check the cafe's current menu, seating rules, connection policy and opening information before travelling.",
+  "guideCardTitle": "Cafe guide: menu, Wi-Fi, seating and work-friendly checks",
+  "guideCardDescription": "Choose a cafe for coffee, a meeting or laptop work using a practical visit checklist.",
+  "sections": [
+    {
+      "heading": "Match the cafe to the reason for your visit",
+      "body": "A quick coffee stop, breakfast, group meeting and laptop work need different seating and noise conditions. Check whether the cafe has indoor or outdoor seating, table size, accessible entry and space for groups. Some cafes restrict laptop use at peak times or have minimum-order rules, so ask before settling in.",
+      "points": [
+        "Confirm current menu and service hours.",
+        "Ask whether laptop use or long stays are restricted.",
+        "Check seating, noise and table size for a meeting.",
+        "Confirm group seating or reservation arrangements."
+      ]
+    },
+    {
+      "heading": "Check Wi-Fi, power and working conditions",
+      "body": "A map listing rarely verifies Wi-Fi speed, password policy, power outlets or work-friendly seating. Ask staff whether Wi-Fi is offered, whether there is a time limit or minimum order and which areas have power outlets. Use a secure connection and avoid sending sensitive work over an open public network.",
+      "points": [
+        "Confirm Wi-Fi availability and any usage conditions.",
+        "Ask whether power outlets are available at the seating area.",
+        "Use a trusted connection or VPN for sensitive work.",
+        "Respect table limits and peak-hour seating policies."
+      ]
+    },
+    {
+      "heading": "Compare menu, dietary needs and total cost",
+      "body": "Cafe menus can change by time of day or outlet. Ask about ingredients and cross-contact if you have a food allergy, and check whether menu prices include applicable taxes or service charges. If the cafe is crowded, consider a take-away option rather than occupying a table needed by other guests.",
+      "points": [
+        "Check the current menu and price before ordering.",
+        "Ask about ingredients for serious allergies or dietary restrictions.",
+        "Confirm whether table service or take-away is available.",
+        "Check whether a reservation or group minimum applies."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do cafes near me always provide free Wi-Fi?",
+      "a": "No. Wi-Fi availability and use policies vary by outlet. Confirm with the cafe before planning a work session."
+    },
+    {
+      "q": "Can I work on a laptop in any cafe?",
+      "a": "Not always. Some cafes restrict laptop use during peak hours or require a minimum order. Ask staff about seating rules before settling in."
+    },
+    {
+      "q": "How can I find a quiet cafe for a meeting?",
+      "a": "Check seating layout and recent information, then call the outlet about noise, reservations and group seating. A map pin does not confirm the atmosphere."
+    },
+    {
+      "q": "How do I check ingredients for a food allergy?",
+      "a": "Ask the cafe about the specific item and possible kitchen cross-contact. Do not assume a menu label guarantees an allergen-free preparation."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Food Safety and Standards Authority of India",
+      "url": "https://www.fssai.gov.in/",
+      "note": "Food safety information and regulatory resources."
+    }
+  ]
+}
