@@ -65,5 +65,66 @@
       "url": "https://www.fssai.gov.in/",
       "note": "Food safety information and regulatory resources."
     }
+  ],
+  "dateModified": "2026-12-01",
+  "relatedGuides": [
+    {
+      "slug": "cafe-wifi-seating-work-and-meeting-checklist",
+      "kicker": "Practical planning guide",
+      "categoryLabel": "cafe",
+      "title": "Choosing a Café for Work or a Meeting: Wi-Fi, Seating and Practical Checks",
+      "description": "A practical checklist for choosing a café for a meeting or work session, including seating, connectivity, power access, noise and ordering expectations.",
+      "intro": "A café listing can help you discover nearby places, but it rarely confirms current seating, Wi-Fi quality, power outlets or noise levels. If you need a reliable work spot or meeting location, check directly with the café and consider the needs of other customers.",
+      "sections": [
+        {
+          "heading": "Check whether the space suits your purpose",
+          "body": "A café that works well for a quick coffee may not be suitable for a long call or group meeting. Look at the layout and recent information, then ask about seating, peak periods and whether laptop use is welcome. Avoid assuming that every table has a power outlet or a quiet environment.",
+          "points": [
+            "Ask whether laptop use or longer stays are welcome.",
+            "Check table size and seating for the number of people attending.",
+            "Choose a suitable time if you need a quieter conversation."
+          ]
+        },
+        {
+          "heading": "Confirm Wi-Fi, power and ordering expectations",
+          "body": "Public Wi-Fi may require a purchase, login or time limit, and connection speed can vary. Do not use an unsecured network for sensitive account activity. Ask staff about power access and order policies, and use a personal hotspot for confidential work when appropriate.",
+          "points": [
+            "Ask staff about Wi-Fi access and any time or purchase conditions.",
+            "Confirm power outlet availability before relying on it.",
+            "Avoid sensitive transactions on open public Wi-Fi."
+          ]
+        },
+        {
+          "heading": "Be considerate during busy periods",
+          "body": "Cafés are shared spaces, and seating may be needed for customers ordering food and drinks. Keep calls at a reasonable volume, avoid occupying large tables alone when busy and follow the café's house rules. If you need a private meeting or long work session, consider a dedicated workspace instead.",
+          "points": [
+            "Keep calls and video meetings at a considerate volume.",
+            "Follow minimum-order or seating policies where posted.",
+            "Choose a dedicated workspace for private or extended meetings."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Do cafés always provide free Wi-Fi?",
+          "a": "No. Access, passwords, time limits and purchase requirements vary by café. Confirm directly before relying on a connection."
+        },
+        {
+          "q": "Can I work from a café for several hours?",
+          "a": "Policies and busy periods differ. Ask staff whether longer laptop use is welcome and respect seating and ordering expectations."
+        },
+        {
+          "q": "Is public café Wi-Fi safe for banking?",
+          "a": "Avoid sensitive account activity on unsecured public networks. Use a trusted connection or your mobile data instead."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Food Safety and Standards Authority of India",
+          "url": "https://www.fssai.gov.in/",
+          "note": "Official food-safety information for food businesses and consumers."
+        }
+      ]
+    }
   ]
 }
